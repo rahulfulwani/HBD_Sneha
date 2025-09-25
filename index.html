@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body, html {
+  height: 100%;
+  margin: 0;
+}
+
+.birthdayimg {
+  background-image: url('https://i.pinimg.com/originals/e2/85/64/e28564741ac3f093bb73d77617d63a75.jpg');
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  color: white;
+  font-size: 35px;
+}
+
+.topleft {
+  position: absolute;
+  color: red;
+  top: 0;
+  left: 12px;
+}
+
+.bottomleft {
+  position: absolute;
+  color: red;
+  bottom:0;
+  left: 18px;
+}
+
+.middle {
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+hr {
+  margin: auto;
+  width: 40%;
+}
+</style>
+</head>
+
+<body>
+<div class="birthdayimg">
+  <div class="topleft">
+    <p></p>
+  </div>
+  <div class="middle">
+    <h1>Ready for the Surprise ?</h1>
+    <hr>
+    <p id="amx" style="font-size:40px"></p>
+  </div>
+  <div class="bottomleft">
+    <p>Created by Rahul</p>
+  </div>
+</div>
+
+<script>
+let count = 0;
+
+let counter = setInterval(function() {
+  document.getElementById("amx").innerHTML = count;
+
+  count++;
+
+  if (count > 5) {
+    clearInterval(counter);
+    document.getElementById("amx").innerHTML = "<p></p><p></p><p></p>Happiest Birthday Sneha! 🎉💐<br><br>Your smile is your true magic – it brightens every moment and spreads so much happiness. Whenever I get to talk to you, I feel really happy. I’m really lucky to have a friend like you.<br><br>May your journey in pharmacy be filled with success, and may your life always stay as cheerful and bright as your beautiful smile. Stay happy, stay blessed, and keep spreading positivity always. 💖😊";
+  }
+}, 1000);
+</script>
+
+</body>
+</html>
